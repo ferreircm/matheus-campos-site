@@ -140,8 +140,7 @@ function Index() {
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy via-navy/75 to-navy/10 lg:bg-gradient-to-r lg:from-navy lg:from-25% lg:via-navy/70 lg:via-45% lg:to-transparent lg:to-75%" />
         <div className="relative mx-auto flex min-h-[90vh] max-w-7xl items-end px-5 lg:items-center lg:px-10">
           <div className="z-10 w-full pb-36 pt-8 text-center lg:max-w-xl lg:pb-48 lg:pt-14 lg:text-left">
-            <blockquote className="relative mx-auto max-w-2xl font-display text-[clamp(2rem,4vw,4.15rem)] leading-[1.25] lg:mx-0"><span className="mr-2 text-gold">“</span>{t.quote}<span className="ml-2 text-gold">”</span></blockquote>
-            <p className="mt-6 text-sm font-medium text-gold sm:text-base">{t.attribution}</p>
+            <blockquote className="relative mx-auto max-w-2xl font-display text-[clamp(2rem,4vw,4.15rem)] leading-[1.25] lg:mx-0 lg:w-max lg:max-w-none lg:whitespace-nowrap lg:text-[clamp(1.5rem,2.2vw,2.1rem)]"><span className="mr-2 text-gold">“</span>{t.quote}<span className="ml-2 text-gold">”</span></blockquote>            <p className="mt-6 text-sm font-medium text-gold sm:text-base">{t.attribution}</p>
             <p className="mt-7 flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-[0.15em] lg:justify-start"><MapPin size={16} className="text-gold" />{t.nationwide}</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
               <Button onClick={() => goToContact()} size="lg" className="h-12 rounded-full bg-teal px-6 font-bold uppercase text-white hover:bg-navy-dark"><CalendarDays />{t.freeQuote}</Button>
