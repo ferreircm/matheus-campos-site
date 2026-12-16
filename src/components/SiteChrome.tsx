@@ -13,8 +13,7 @@ export function SiteFooter({ language }: { language: Language }) {
   const t = translations[language];
   return (
     <footer className="bg-navy px-5 py-14 text-center text-white">
-      <Logo className="mx-auto h-12 w-12" />
-      <p className="mt-4 font-display text-lg">MATHEUS CAMPOS</p>
+      <Logo className="mx-auto h-16" />
       <p className="mt-2 text-xs text-light-gray">{t.footerTitle} • NPN: 22343676</p>
       <nav className="mt-6 flex items-center justify-center gap-6 text-xs font-medium" aria-label="Legal">
         <Link to="/privacy" className="hover:text-gold">{t.footerLinks.privacy}</Link>
