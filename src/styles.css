@@ -43,8 +43,8 @@
   --radius: 0.5rem;
   --navy: #030f26;
   --navy-dark: #010812;
-  --teal: #8a6d0b;
-  --gold: #c9a227;
+   --teal: #8c6d2f;
+  --gold: #d2b074;
   --white: #ffffff;
   --light-gray: #f4f6f8;
   --body-text: #5a6772;
@@ -91,4 +91,20 @@
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero-ring { stroke-dashoffset: 0; animation: none; }
+}
+
+/* Gold buttons with navy text (matches brand banner) */
+.bg-teal { background-color: var(--gold); color: var(--navy); }
+.bg-teal:hover { background-color: var(--navy-dark); color: #fff; }
+
+/* Smooth fade from the top bar into the hero photo */
+header.sticky { border-bottom-color: transparent; }
+#top::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 9rem;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, var(--navy) 0%, color-mix(in srgb, var(--navy) 60%, transparent) 45%, transparent 100%);
 }
