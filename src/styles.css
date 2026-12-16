@@ -103,7 +103,7 @@ header.sticky { border-bottom-color: transparent; }
   content: "";
   position: absolute;
   inset: 0 0 auto 0;
-  height: 9rem;
+  height: 3.5rem;
   z-index: 1;
   pointer-events: none;
   background: linear-gradient(to bottom, var(--navy) 0%, transparent 100%);}
