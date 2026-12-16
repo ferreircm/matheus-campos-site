@@ -32,9 +32,9 @@ export function SubpageLayout({ language, choose, children }: { language: Langua
     <main className="min-h-screen overflow-x-clip bg-white text-body-text">
       <header className="sticky top-0 z-40 border-b border-white/10 bg-navy">
         <div className="mx-auto flex h-22 max-w-7xl items-center justify-between gap-4 px-4 lg:px-10">
-          <Link to="/" className="flex min-w-0 flex-col items-center gap-1" aria-label="Matheus Campos home">
-            <Logo className="h-12 shrink-0" />
-            <span className="block whitespace-nowrap text-[8px] font-bold uppercase leading-3 tracking-[0.15em] text-white sm:text-[9px]">{t.subtitle}</span>
+          <Link to="/" className="flex min-w-0 items-center gap-3" aria-label="Matheus Campos home">
+            <Logo className="h-14 shrink-0" />
+            <span className="block max-w-44 text-[10px] font-bold uppercase leading-4 tracking-[0.15em] text-white sm:text-xs">{t.subtitle}</span>
           </Link>
           <LanguageSwitcher language={language} choose={choose} />
         </div>
