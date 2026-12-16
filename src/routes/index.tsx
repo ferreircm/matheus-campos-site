@@ -118,9 +118,9 @@ function Index() {
     <main className="min-h-screen overflow-x-clip bg-white text-body-text">
       <header className="sticky top-0 z-40 border-b border-white/10 bg-navy">
         <div className="mx-auto flex h-22 max-w-7xl items-center justify-between px-4 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-10">
-          <a href="#top" className="flex min-w-0 items-center gap-3 justify-self-start" aria-label="Matheus Campos home">
-            <Logo className="h-14 w-12 shrink-0" />
-            <span className="min-w-0"><span className="block truncate font-display text-base text-gold sm:text-xl">MATHEUS CAMPOS</span><span className="mt-1 block max-w-62 text-[8px] font-bold uppercase leading-3 tracking-[0.15em] text-white sm:text-[9px]">{t.subtitle}</span></span>
+          <a href="#top" className="flex min-w-0 flex-col items-center gap-1 justify-self-start" aria-label="Matheus Campos home">
+            <Logo className="h-12 shrink-0" />
+            <span className="block whitespace-nowrap text-[8px] font-bold uppercase leading-3 tracking-[0.15em] text-white sm:text-[9px]">{t.subtitle}</span>
           </a>
           <nav className="hidden items-center gap-9 text-sm font-medium text-white lg:flex"><a href="#services" className="hover:text-gold">{t.nav.services}</a><a href="#about" className="hover:text-gold">{t.nav.about}</a><a href="#contact" className="hover:text-gold">{t.nav.contact}</a></nav>
           <div className="hidden justify-self-end lg:flex"><LanguageSwitcher language={language} choose={chooseLanguage} /></div>
